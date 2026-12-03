@@ -4022,6 +4022,58 @@
         "plant hire"
       ],
       "sortOrder": 334
+    },
+    {
+      "id": "cat-photographers",
+      "vertical": "trades",
+      "name": "Photographers",
+      "nameSingular": "Photographer",
+      "slug": "photographers",
+      "schemaType": "ProfessionalService",
+      "description": "Family, maternity and newborn sessions, headshots, weddings, events and commercial work, in a studio or on location. No licence covers photography, so the things worth asking are who owns the copyright in the images, how many edited files are included, how long the gallery stays online and what prints cost on top. Anyone photographing children for work may also need a Working With Children Check in their state.",
+      "synonyms": [
+        "photographer near me",
+        "family photographer",
+        "newborn photographer",
+        "headshot photographer",
+        "commercial photographer",
+        "how much does a family photo shoot cost"
+      ],
+      "sortOrder": 520
+    },
+    {
+      "id": "cat-buyers-agents",
+      "vertical": "trades",
+      "name": "Buyer's Agents",
+      "nameSingular": "Buyer's Agent",
+      "slug": "buyers-agents",
+      "schemaType": "RealEstateAgent",
+      "description": "Buyer's agents, also called buyer's advocates, act for the person buying a property rather than the vendor. In Victoria they need an estate agent's licence from Consumer Affairs Victoria, and in New South Wales a licence or certificate under the Property and Stock Agents Act. Fees are a fixed amount or a percentage of the price and should be set out in writing before the search starts, along with whether the agent takes any payment from the selling side.",
+      "synonyms": [
+        "buyer's agent near me",
+        "buyers advocate",
+        "how much does a buyers agent cost",
+        "buyers agent first home buyer",
+        "someone to bid at auction for me"
+      ],
+      "sortOrder": 415
+    },
+    {
+      "id": "cat-business-consultants",
+      "vertical": "trades",
+      "name": "Business Consultants",
+      "nameSingular": "Business Consultant",
+      "slug": "business-consultants",
+      "schemaType": "ProfessionalService",
+      "description": "Consultants who help a business with planning, compliance, registration, systems and growth. No licence covers the title, so the test is what the consultant has done before for businesses like yours, what exactly is delivered and by when, and whether the price is fixed. A consultant who prepares compliance documents is not the regulator or the auditor, and should say so.",
+      "synonyms": [
+        "business consultant near me",
+        "compliance consultant",
+        "ndis registration help",
+        "business plan help",
+        "small business advice"
+      ],
+      "sortOrder": 505
     }
   ],
   "modifiers": [

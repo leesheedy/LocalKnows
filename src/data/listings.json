@@ -2065,6 +2065,467 @@
   ]
  },
  {
+  "id": "biz-flow-plumbing-solutions",
+  "slug": "flow-plumbing-solutions",
+  "name": "Flow Plumbing Solutions",
+  "status": "claimed",
+  "vertical": "trades",
+  "categoryIds": [
+   "cat-plumbers"
+  ],
+  "description": "Flow Plumbing Solutions is a Newcastle plumber based in Mayfield West. The business lists general plumbing, emergency plumbing, blocked drains, gas fitting and hot water, and says it is open 24 hours a day, seven days a week. It works across Newcastle, Lake Macquarie, Maitland, Port Stephens, the Hunter Valley and the Central Coast.",
+  "phone": "0461 408 283",
+  "website": "https://flowplumbingsolutions.com.au/",
+  "addressLine": "17 Murray Dwyer Circuit, Mayfield West",
+  "localityId": "loc-nsw-newcastle",
+  "postcode": "2304",
+  "isMobile": false,
+  "serviceAreaIds": [
+   "loc-nsw-newcastle",
+   "loc-nsw-raymond-terrace"
+  ],
+  "serviceAreaInferred": true,
+  "logoText": "FP",
+  "logoTheme": "d",
+  "attributes": {
+   "emergency_callout": "yes",
+   "after_hours": "yes",
+   "open_saturday": "yes",
+   "open_sunday": "yes"
+  },
+  "licences": [],
+  "hours": [
+   {
+    "day": 0,
+    "opens": "00:00",
+    "closes": "23:59",
+    "closed": false
+   },
+   {
+    "day": 1,
+    "opens": "00:00",
+    "closes": "23:59",
+    "closed": false
+   },
+   {
+    "day": 2,
+    "opens": "00:00",
+    "closes": "23:59",
+    "closed": false
+   },
+   {
+    "day": 3,
+    "opens": "00:00",
+    "closes": "23:59",
+    "closed": false
+   },
+   {
+    "day": 4,
+    "opens": "00:00",
+    "closes": "23:59",
+    "closed": false
+   },
+   {
+    "day": 5,
+    "opens": "00:00",
+    "closes": "23:59",
+    "closed": false
+   },
+   {
+    "day": 6,
+    "opens": "00:00",
+    "closes": "23:59",
+    "closed": false
+   }
+  ],
+  "reviews": [],
+  "qualityScore": 92,
+  "isSample": false,
+  "sources": [
+   "https://flowplumbingsolutions.com.au/"
+  ],
+  "confidence": "high",
+  "lastCheckedAt": "2026-12-03",
+  "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Flow%20Plumbing%20Solutions%20Newcastle%20NSW",
+  "highlights": [
+   "Open 24 hours, 7 days, as stated by the business",
+   "Emergency plumbing and blocked drains",
+   "Gas fitting and hot water",
+   "Covers Newcastle, Lake Macquarie, Maitland, Port Stephens, the Hunter Valley and the Central Coast"
+  ],
+  "claimedAt": "2026-12-03",
+  "logo": {
+   "src": "/img/biz/flow-plumbing-solutions/logo.png"
+  },
+  "photos": [
+   {
+    "src": "/img/biz/flow-plumbing-solutions/branded-utes-newcastle-beach.jpg",
+    "alt": "Two white Flow Plumbing Solutions utes parked above a Newcastle beach, a length of pipe on the roof rack"
+   },
+   {
+    "src": "/img/biz/flow-plumbing-solutions/service-vehicles.jpg",
+    "alt": "Flow Plumbing Solutions tray ute with aluminium toolboxes, a second branded ute behind it"
+   }
+  ]
+ },
+ {
+  "id": "biz-anu-jewellers",
+  "slug": "anu-jewellers",
+  "name": "Anu Jewellers",
+  "status": "claimed",
+  "vertical": "trades",
+  "categoryIds": [
+   "cat-jewellers"
+  ],
+  "description": "Anu Jewellers is a jewellery showroom in Craigieburn, in Melbourne's north. It sells 22K and 24K gold, diamond, bridal and Indian jewellery, including bangles, chains, necklaces, jhumki earrings and Punjabi gold sets, and takes enquiries for custom pieces. The business also lists gold bullion, cash for gold and jewellery repairs.",
+  "phone": "0431 429 687",
+  "website": "https://anujewellers.com.au/",
+  "addressLine": "Shop 6, 3 Highlander Drive, Craigieburn",
+  "localityId": "loc-vic-melbourne",
+  "postcode": "3064",
+  "isMobile": false,
+  "serviceAreaIds": [
+   "loc-vic-melbourne",
+   "loc-vic-werribee",
+   "loc-vic-dandenong"
+  ],
+  "serviceAreaInferred": true,
+  "logoText": "AJ",
+  "logoTheme": "f",
+  "attributes": {
+   "open_saturday": "yes"
+  },
+  "licences": [],
+  "hours": [],
+  "reviews": [],
+  "qualityScore": 78,
+  "isSample": false,
+  "sources": [
+   "https://anujewellers.com.au/"
+  ],
+  "confidence": "high",
+  "lastCheckedAt": "2026-12-03",
+  "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Anu%20Jewellers%20Melbourne%20VIC",
+  "facebook": "https://www.facebook.com/p/Anu-Jewellers-100070632428925/",
+  "instagram": "https://www.instagram.com/anu_jewellers/",
+  "highlights": [
+   "22K and 24K gold jewellery",
+   "Diamond and bridal jewellery",
+   "Indian and Punjabi traditional designs",
+   "Custom jewellery on enquiry",
+   "Gold bullion, cash for gold and repairs"
+  ],
+  "claimedAt": "2026-12-03",
+  "logo": {
+   "src": "/img/biz/anu-jewellers/logo.png"
+  }
+ },
+ {
+  "id": "biz-buyers-agent-victoria",
+  "slug": "buyers-agent-victoria",
+  "name": "Buyer's Agent Victoria",
+  "legalName": "Buyer's Agent Victoria Pty Ltd",
+  "status": "claimed",
+  "vertical": "trades",
+  "categoryIds": [
+   "cat-buyers-agents"
+  ],
+  "description": "Buyer's Agent Victoria is a buyer's advocacy business run by Jason McCall from Thornbury, acting for buyers only. It buys across Melbourne with a focus on the north side, especially Northcote, Thornbury and Preston, and works with first home buyers, upsizers, downsizers and investors. The service covers the search, inspections, valuation against comparable sales, negotiating or bidding, and the run to settlement.",
+  "phone": "0477 196 858",
+  "website": "https://buyersagentvic.com.au/",
+  "addressLine": "48 Gooch Street, Thornbury",
+  "localityId": "loc-vic-melbourne",
+  "postcode": "3071",
+  "isMobile": false,
+  "serviceAreaIds": [
+   "loc-vic-melbourne",
+   "loc-vic-werribee",
+   "loc-vic-dandenong"
+  ],
+  "serviceAreaInferred": true,
+  "logoText": "BS",
+  "logoTheme": "b",
+  "attributes": {},
+  "licences": [],
+  "hours": [
+   {
+    "day": 1,
+    "opens": "09:00",
+    "closes": "17:00",
+    "closed": false
+   },
+   {
+    "day": 2,
+    "opens": "09:00",
+    "closes": "17:00",
+    "closed": false
+   },
+   {
+    "day": 3,
+    "opens": "09:00",
+    "closes": "17:00",
+    "closed": false
+   },
+   {
+    "day": 4,
+    "opens": "09:00",
+    "closes": "17:00",
+    "closed": false
+   },
+   {
+    "day": 5,
+    "opens": "09:00",
+    "closes": "17:00",
+    "closed": false
+   },
+   {
+    "day": 6,
+    "opens": "09:00",
+    "closes": "15:00",
+    "closed": false
+   }
+  ],
+  "reviews": [],
+  "qualityScore": 90,
+  "isSample": false,
+  "sources": [
+   "https://buyersagentvic.com.au/"
+  ],
+  "confidence": "high",
+  "lastCheckedAt": "2026-12-03",
+  "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Buyer's%20Agent%20Victoria%20Melbourne%20VIC",
+  "instagram": "https://instagram.com/buyersagentvic_",
+  "highlights": [
+   "Buyer-side only, never acts for the vendor",
+   "Focus on Northcote, Thornbury and Preston",
+   "First home buyers, upsizers, downsizers and investors",
+   "Negotiates or bids at auction for the buyer",
+   "Licensed with Consumer Affairs Victoria, as stated by the business"
+  ],
+  "claimedAt": "2026-12-03"
+ },
+ {
+  "id": "biz-jaylex-building",
+  "slug": "jaylex-building",
+  "name": "Jaylex Building",
+  "status": "claimed",
+  "vertical": "trades",
+  "categoryIds": [
+   "cat-builders"
+  ],
+  "description": "Jaylex Building is a renovation builder run by Barry Smith, a qualified builder with more than 30 years of experience, working across Albury, Wodonga and surrounds. The business does bathroom renovations, kitchen renovations, ground floor and upstairs extensions and whole home renovations, and gives an estimate on time, cost and whether council approval is needed before quoting.",
+  "phone": "0499 994 983",
+  "website": "https://jaylexbuilding.com.au/",
+  "localityId": "loc-vic-barnawartha",
+  "postcode": "3688",
+  "isMobile": true,
+  "serviceAreaIds": [
+   "loc-vic-barnawartha",
+   "loc-nsw-howlong",
+   "loc-vic-west-wodonga",
+   "loc-vic-wodonga",
+   "loc-nsw-west-albury",
+   "loc-vic-rutherglen",
+   "loc-nsw-south-albury",
+   "loc-nsw-glenroy",
+   "loc-nsw-albury",
+   "loc-nsw-hamilton-valley",
+   "loc-nsw-north-albury"
+  ],
+  "serviceAreaInferred": true,
+  "logoText": "JB",
+  "logoTheme": "f",
+  "attributes": {
+   "mobile_service": "yes",
+   "open_saturday": "yes"
+  },
+  "licences": [],
+  "hours": [
+   {
+    "day": 1,
+    "opens": "08:00",
+    "closes": "18:00",
+    "closed": false
+   },
+   {
+    "day": 2,
+    "opens": "08:00",
+    "closes": "18:00",
+    "closed": false
+   },
+   {
+    "day": 3,
+    "opens": "08:00",
+    "closes": "18:00",
+    "closed": false
+   },
+   {
+    "day": 4,
+    "opens": "08:00",
+    "closes": "18:00",
+    "closed": false
+   },
+   {
+    "day": 5,
+    "opens": "08:00",
+    "closes": "18:00",
+    "closed": false
+   },
+   {
+    "day": 6,
+    "opens": "09:00",
+    "closes": "12:00",
+    "closed": false
+   }
+  ],
+  "reviews": [],
+  "qualityScore": 86,
+  "isSample": false,
+  "sources": [
+   "https://jaylexbuilding.com.au/"
+  ],
+  "confidence": "high",
+  "lastCheckedAt": "2026-12-03",
+  "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jaylex%20Building%20Barnawartha%20VIC",
+  "facebook": "https://www.facebook.com/JaylexBuilding/",
+  "instagram": "https://www.instagram.com/jaylex.building/",
+  "highlights": [
+   "Bathroom and kitchen renovations",
+   "Ground floor and upstairs extensions",
+   "Owner builder Barry Smith, more than 30 years in the trade",
+   "Works across Albury, Wodonga and surrounds"
+  ],
+  "claimedAt": "2026-12-03",
+  "logo": {
+   "src": "/img/biz/jaylex-building/logo.png"
+  },
+  "photos": [
+   {
+    "src": "/img/biz/jaylex-building/renovation-and-extension.jpg",
+    "alt": "Open plan kitchen and living extension with a stone island bench and timber floors leading out to a paddock"
+   },
+   {
+    "src": "/img/biz/jaylex-building/bathroom-renovation.jpg",
+    "alt": "Renovated bathroom with sage green subway tiles, a freestanding bath and a black rainfall shower"
+   },
+   {
+    "src": "/img/biz/jaylex-building/cedar-roof-entertaining-area.jpg",
+    "alt": "Cedar lined roof over an outdoor entertaining area, lit by an LED strip at dusk"
+   }
+  ]
+ },
+ {
+  "id": "biz-gary-bell-portraits",
+  "slug": "gary-bell-portraits",
+  "name": "Gary Bell Portraits",
+  "status": "claimed",
+  "vertical": "trades",
+  "categoryIds": [
+   "cat-photographers"
+  ],
+  "description": "Gary Bell Portraits is a Coffs Harbour photographer with more than 35 years behind the camera, from underwater and wildlife work to portraits. Sessions cover family, maternity and newborn, headshots and personal branding, studio, fashion and glamour, pet and commercial photography, in the studio or on location across the Coffs Coast, including Sawtell, Woolgoolga, Boambee and Korora.",
+  "phone": "0448 802 450",
+  "website": "https://garybellportraits.com/",
+  "localityId": "loc-nsw-coffs-harbour",
+  "postcode": "2450",
+  "isMobile": true,
+  "serviceAreaIds": [
+   "loc-nsw-coffs-harbour"
+  ],
+  "serviceAreaInferred": false,
+  "logoText": "GB",
+  "logoTheme": "f",
+  "attributes": {
+   "booking_required": "yes"
+  },
+  "licences": [],
+  "hours": [],
+  "reviews": [],
+  "qualityScore": 68,
+  "isSample": false,
+  "sources": [
+   "https://garybellportraits.com/",
+   "https://garybellportraits.com/contact/"
+  ],
+  "confidence": "high",
+  "lastCheckedAt": "2026-12-03",
+  "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Gary%20Bell%20Portraits%20Coffs%20Harbour%20NSW",
+  "facebook": "https://www.facebook.com/garybellportraits",
+  "instagram": "https://www.instagram.com/gary.bell.portraits",
+  "highlights": [
+   "Family, maternity and newborn sessions",
+   "Headshots, personal branding and commercial work",
+   "Studio or on location across the Coffs Coast",
+   "Holds a current Working With Children Check, as stated by the business",
+   "Fine art prints of coastal landscapes"
+  ],
+  "claimedAt": "2026-12-03",
+  "logo": {
+   "src": "/img/biz/gary-bell-portraits/logo.png"
+  },
+  "photos": [
+   {
+    "src": "/img/biz/gary-bell-portraits/fashion.jpg",
+    "alt": "Woman in a flowing white tulle gown among mossy boulders and tree ferns in rainforest"
+   },
+   {
+    "src": "/img/biz/gary-bell-portraits/portrait.jpg",
+    "alt": "Studio portrait of a woman in a pink lace top with yellow wattle in her hair"
+   },
+   {
+    "src": "/img/biz/gary-bell-portraits/commercial.jpg",
+    "alt": "Two business owners at an office desk with a laptop, shot for commercial branding"
+   }
+  ]
+ },
+ {
+  "id": "biz-veyora",
+  "slug": "veyora",
+  "name": "Veyora",
+  "legalName": "Suhaili Medical Group Pty Ltd",
+  "status": "claimed",
+  "vertical": "trades",
+  "categoryIds": [
+   "cat-business-consultants"
+  ],
+  "description": "Veyora is a Sydney based consultancy that helps NDIS and aged care providers through registration and audit, online and across Australia. It writes policies, procedures and registers to the NDIS Practice Standards and the strengthened Aged Care Quality Standards, lodges applications, and prepares key personnel for the auditor interview. It also runs mock and internal audits, staff training and ongoing compliance checks. Veyora is not a care provider and not an auditor.",
+  "phone": "1800 701 520",
+  "website": "https://veyora.com.au/",
+  "addressLine": "526/368 Sussex Street",
+  "localityId": "loc-nsw-sydney",
+  "postcode": "2000",
+  "isMobile": false,
+  "serviceAreaIds": [
+   "loc-nsw-sydney",
+   "loc-nsw-bankstown",
+   "loc-nsw-parramatta",
+   "loc-nsw-liverpool"
+  ],
+  "serviceAreaInferred": true,
+  "logoText": "VE",
+  "logoTheme": "d",
+  "attributes": {},
+  "licences": [],
+  "hours": [],
+  "reviews": [],
+  "qualityScore": 74,
+  "isSample": false,
+  "sources": [
+   "https://veyora.com.au/"
+  ],
+  "confidence": "high",
+  "lastCheckedAt": "2026-12-03",
+  "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Veyora%20Sydney%20NSW",
+  "highlights": [
+   "NDIS registration documentation, verification and certification",
+   "Aged care registration under the Aged Care Act 2024",
+   "Mock audits, internal audits and audit coaching",
+   "Works online with providers across Australia",
+   "Free 20 minute call, as offered by the business"
+  ],
+  "claimedAt": "2026-12-03"
+ },
+ {
   "id": "biz-albury-wodonga-sailing-club",
   "slug": "albury-wodonga-sailing-club",
   "name": "Albury Wodonga Sailing Club",

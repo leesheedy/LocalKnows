@@ -29,7 +29,7 @@ import QuoteCta from '~/components/QuoteCta.astro';
 import { quoteServiceForCategorySlug } from '~/lib/quote-services';
 import { outboundRel } from '~/lib/indexability';
 import { description as fitDescription, firstSentence } from '~/lib/seo';
-import { dayName, formatTime, otherStateLabel, listingDescription, listingTitleLadder } from '~/lib/copy';
+import { dayName, formatSpan, otherStateLabel, listingDescription, listingTitleLadder } from '~/lib/copy';
 import { listingMedia } from '~/lib/media';
 import { humanDate } from '~/lib/build';
 import {
@@ -184,7 +184,7 @@ const faqs = [
           a:
             hours
               .filter((h) => !h.closed)
-              .map((h) => dayName(h.day) + ' ' + formatTime(h.opens) + ' to ' + formatTime(h.closes))
+              .map((h) => dayName(h.day) + ' ' + formatSpan(h.opens, h.closes, ' to ').replace(/^Open/, 'open'))
               .join(', ') +
             '. Hours change, especially over public holidays, so confirm before you travel.',
         },
@@ -481,7 +481,7 @@ const isOwned = listing.status === 'verified' || listing.status === 'claimed';
                       <td>
                         {h.closed || !h.opens
                           ? 'Closed'
-                          : formatTime(h.opens) + ' – ' + formatTime(h.closes)}
+                          : formatSpan(h.opens, h.closes)}
                       </td>
                     </tr>
                   ))}

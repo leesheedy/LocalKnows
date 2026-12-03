@@ -870,6 +870,16 @@ export function formatTime(t?: string): string {
   return m === 0 ? hour12 + suffix : hour12 + ':' + String(m).padStart(2, '0') + suffix;
 }
 
+/**
+ * One day's opening hours as a reader says them. Midnight to midnight is
+ * written 00:00 to 23:59 in the data, the way schema.org asks for it, and would
+ * otherwise read "12am – 11:59pm".
+ */
+export function formatSpan(opens?: string, closes?: string, sep = ' – '): string {
+  if (opens === '00:00' && (closes === '23:59' || closes === '24:00')) return 'Open 24 hours';
+  return formatTime(opens) + sep + formatTime(closes);
+}
+
 export function stateLabel(code: 'NSW' | 'VIC'): string {
   return STATES[code].name;
 }
