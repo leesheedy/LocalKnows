@@ -358,6 +358,15 @@ for (const r of raw) {
 
     highlights: Array.isArray(r.highlights) ? r.highlights : [],
     priceBand: r.priceBand,
+
+    // Set only on a record whose claim was matched to the business. 'claimed'
+    // is the one status a research file may assert: 'verified' means a licence
+    // number returned as current from the state register, which is a check and
+    // not something anybody types into a JSON file.
+    ...(r.status === 'claimed' ? { status: 'claimed', claimedAt: r.claimedAt } : {}),
+    // Imagery the owner sent with the claim. Paths are checked by preflight.
+    ...(r.logo ? { logo: r.logo } : {}),
+    ...(Array.isArray(r.photos) && r.photos.length ? { photos: r.photos } : {}),
   });
 }
 
